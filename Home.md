@@ -4,30 +4,30 @@ Welcome to the J2EE-Disign-Pattern wiki!
 J2EE Design Patterns
 J2EE design patterns are built for the developing the Enterprise Web-based Applications.
 
-In J2EE , there are mainly three types of design patterns, which are further divided into their sub-parts:
+Mainly categories these to three types of design patterns:
 
 1. Presentation Layer Design Pattern
-Intercepting Filter Pattern
+* Intercepting Filter Pattern
 
-Front Controller Pattern
+* Front Controller Pattern
 
-View Helper Pattern
+* View Helper Pattern
 
-Composite View Pattern
+* Composite View Pattern
 
 2. Business Layer Design Pattern
 
-Business Delegate Pattern
+* Business Delegate Pattern
 
-Service Locator Pattern
+* Service Locator Pattern
 
-Session Facade Pattern
+* Session Facade Pattern
 
-Transfer Object Pattern
+* Transfer Object Pattern
 
 
 3. Integration Layer Design Pattern
 
-Data Access Object Pattern
+* Data Access Object Pattern
 
-Web Service Broker Pattern
+* Web Service Broker Pattern
